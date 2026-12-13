@@ -1,5 +1,9 @@
 # NES Launcher Compiler (Mesen) — Windows GUI
 
+<p align="center">
+  <img src="./preview.jpg" alt="NES Launcher Compiler GUI" width="700" />
+</p>
+
 Aplikasi Windows GUI standalone untuk membuat file launcher executable (`.exe`) yang menjalankan file ROM **NES / Famicom** (`.nes`, `.fds`, `.nsf`, `.nsfe`, `.unf`, `.unif`, `.zip`, `.7z`) secara langsung melalui emulator **Mesen** menggunakan path relatif.
 
 > **Catatan:** Repositori ini hanya berisi utilitas pembuat launcher (compiler GUI & skrip rebuild). Tidak ada file game atau ROM berhak cipta yang disertakan.
